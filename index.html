@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoVault - Professional Crypto Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                        <rect width="40" height="40" rx="8" fill="url(#logoGradient)"/>
+                        <path d="M20 10L25 18H15L20 10Z" fill="white"/>
+                        <path d="M15 18L20 26L25 18" fill="white" opacity="0.8"/>
+                        <defs>
+                            <linearGradient id="logoGradient" x1="0" y1="0" x2="40" y2="40">
+                                <stop offset="0%" stop-color="#6366f1"/>
+                                <stop offset="100%" stop-color="#8b5cf6"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span>CryptoVault</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#markets">Markets</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="btn-secondary">Sign In</button>
+                    <button class="btn-primary">Sign Up</button>
+                </div>
+                <button class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Animated Background -->
+    <section id="home" class="hero">
+        <canvas id="particleCanvas"></canvas>
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="gradient-text">The Future</span> of Crypto
+                        <br>Platform
+                    </h1>
+                    <p class="hero-subtitle">
+                        The most advanced platform for secure, fast, and professional 
+                        cryptocurrency transactions. Trusted by thousands of users.
+                    </p>
+                    <div class="hero-cta">
+                        <button class="btn-hero-primary">
+                            <span>Get Started</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <button class="btn-hero-secondary">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M10 18C14.4183 18 18 14.4183 18 10C18 5.58172 14.4183 2 10 2C5.58172 2 2 5.58172 2 10C2 14.4183 5.58172 18 10 18Z" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 7L12 10L8 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Watch Demo</span>
+                        </button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-value">$2.4B+</div>
+                            <div class="stat-label">Trading Volume</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">500K+</div>
+                            <div class="stat-label">Active Users</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">150+</div>
+                            <div class="stat-label">Cryptocurrencies</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">99.9%</div>
+                            <div class="stat-label">Uptime</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-mouse"></div>
+        </div>
+    </section>
+
+    <!-- Live Crypto Prices -->
+    <section class="crypto-ticker">
+        <div class="ticker-container">
+            <div class="ticker-content">
+                <div class="ticker-item">
+                    <span class="ticker-symbol">BTC</span>
+                    <span class="ticker-price" data-symbol="BTC">$43,250</span>
+                    <span class="ticker-change positive">+2.45%</span>
+                </div>
+                <div class="ticker-item">
+                    <span class="ticker-symbol">ETH</span>
+                    <span class="ticker-price" data-symbol="ETH">$2,680</span>
+                    <span class="ticker-change positive">+1.89%</span>
+                </div>
+                <div class="ticker-item">
+                    <span class="ticker-symbol">BNB</span>
+                    <span class="ticker-price" data-symbol="BNB">$315</span>
+                    <span class="ticker-change negative">-0.32%</span>
+                </div>
+                <div class="ticker-item">
+                    <span class="ticker-symbol">SOL</span>
+                    <span class="ticker-price" data-symbol="SOL">$98</span>
+                    <span class="ticker-change positive">+5.12%</span>
+                </div>
+                <div class="ticker-item">
+                    <span class="ticker-symbol">ADA</span>
+                    <span class="ticker-price" data-symbol="ADA">$0.52</span>
+                    <span class="ticker-change positive">+0.87%</span>
+                </div>
+                <div class="ticker-item">
+                    <span class="ticker-symbol">XRP</span>
+                    <span class="ticker-price" data-symbol="XRP">$0.61</span>
+                    <span class="ticker-change negative">-1.23%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Markets Section -->
+    <section id="markets" class="markets-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Popular Cryptocurrencies</h2>
+                <p class="section-subtitle">Real-time price tracking and analysis</p>
+            </div>
+            <div class="markets-grid">
+                <div class="market-card">
+                    <div class="market-card-header">
+                        <div class="market-icon">
+                            <div class="icon-bg btc">₿</div>
+                        </div>
+                        <div class="market-info">
+                            <h3>Bitcoin</h3>
+                            <span>BTC</span>
+                        </div>
+                    </div>
+                    <div class="market-price">
+                        <span class="price">$43,250.45</span>
+                        <span class="change positive">+2.45%</span>
+                    </div>
+                    <div class="market-chart">
+                        <canvas class="mini-chart" data-symbol="BTC"></canvas>
+                    </div>
+                </div>
+                <div class="market-card">
+                    <div class="market-card-header">
+                        <div class="market-icon">
+                            <div class="icon-bg eth">Ξ</div>
+                        </div>
+                        <div class="market-info">
+                            <h3>Ethereum</h3>
+                            <span>ETH</span>
+                        </div>
+                    </div>
+                    <div class="market-price">
+                        <span class="price">$2,680.32</span>
+                        <span class="change positive">+1.89%</span>
+                    </div>
+                    <div class="market-chart">
+                        <canvas class="mini-chart" data-symbol="ETH"></canvas>
+                    </div>
+                </div>
+                <div class="market-card">
+                    <div class="market-card-header">
+                        <div class="market-icon">
+                            <div class="icon-bg bnb">BNB</div>
+                        </div>
+                        <div class="market-info">
+                            <h3>Binance Coin</h3>
+                            <span>BNB</span>
+                        </div>
+                    </div>
+                    <div class="market-price">
+                        <span class="price">$315.78</span>
+                        <span class="change negative">-0.32%</span>
+                    </div>
+                    <div class="market-chart">
+                        <canvas class="mini-chart" data-symbol="BNB"></canvas>
+                    </div>
+                </div>
+                <div class="market-card">
+                    <div class="market-card-header">
+                        <div class="market-icon">
+                            <div class="icon-bg sol">SOL</div>
+                        </div>
+                        <div class="market-info">
+                            <h3>Solana</h3>
+                            <span>SOL</span>
+                        </div>
+                    </div>
+                    <div class="market-price">
+                        <span class="price">$98.12</span>
+                        <span class="change positive">+5.12%</span>
+                    </div>
+                    <div class="market-chart">
+                        <canvas class="mini-chart" data-symbol="SOL"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why CryptoVault?</h2>
+                <p class="section-subtitle">Professional features, secure infrastructure</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect width="48" height="48" rx="12" fill="rgba(99, 102, 241, 0.1)"/>
+                            <path d="M24 16L28 22H20L24 16Z" fill="#6366f1"/>
+                            <path d="M20 22L24 30L28 22" fill="#6366f1" opacity="0.8"/>
+                        </svg>
+                    </div>
+                    <h3>Secure Wallet</h3>
+                    <p>Your assets are safe with multi-signature support and cold wallet integration.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect width="48" height="48" rx="12" fill="rgba(139, 92, 246, 0.1)"/>
+                            <path d="M24 12L32 20V28L24 36L16 28V20L24 12Z" fill="#8b5cf6"/>
+                        </svg>
+                    </div>
+                    <h3>Fast Transactions</h3>
+                    <p>Transaction confirmation in milliseconds. Low fees, high speed.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect width="48" height="48" rx="12" fill="rgba(236, 72, 153, 0.1)"/>
+                            <circle cx="24" cy="24" r="8" fill="#ec4899"/>
+                            <circle cx="24" cy="24" r="4" fill="white"/>
+                        </svg>
+                    </div>
+                    <h3>Advanced Analytics</h3>
+                    <p>Make informed decisions with professional charts and technical analysis tools.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect width="48" height="48" rx="12" fill="rgba(59, 130, 246, 0.1)"/>
+                            <path d="M24 14L30 20H26V28H22V20H18L24 14Z" fill="#3b82f6"/>
+                            <path d="M18 32H30V34H18V32Z" fill="#3b82f6"/>
+                        </svg>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Our expert team is always by your side. Instant help and support.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect width="48" height="48" rx="12" fill="rgba(34, 197, 94, 0.1)"/>
+                            <path d="M24 16L20 20H28L24 16Z" fill="#22c55e"/>
+                            <rect x="18" y="22" width="12" height="8" rx="2" fill="#22c55e"/>
+                        </svg>
+                    </div>
+                    <h3>Low Fees</h3>
+                    <p>Competitive fee structure. Even lower fees based on your trading volume.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect width="48" height="48" rx="12" fill="rgba(245, 158, 11, 0.1)"/>
+                            <circle cx="24" cy="20" r="6" fill="#f59e0b"/>
+                            <path d="M18 30C18 27.7909 19.7909 26 22 26H26C28.2091 26 30 27.7909 30 30V32H18V30Z" fill="#f59e0b"/>
+                        </svg>
+                    </div>
+                    <h3>KYC/AML Compliant</h3>
+                    <p>Security and compliance meeting international standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Step Into the Crypto World</h2>
+                <p>Join thousands of users and start your cryptocurrency journey</p>
+                <button class="btn-cta">
+                    <span>Create Free Account</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect width="40" height="40" rx="8" fill="url(#footerLogoGradient)"/>
+                            <path d="M20 10L25 18H15L20 10Z" fill="white"/>
+                            <path d="M15 18L20 26L25 18" fill="white" opacity="0.8"/>
+                            <defs>
+                                <linearGradient id="footerLogoGradient" x1="0" y1="0" x2="40" y2="40">
+                                    <stop offset="0%" stop-color="#6366f1"/>
+                                    <stop offset="100%" stop-color="#8b5cf6"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <span>CryptoVault</span>
+                    </div>
+                    <p>The future of cryptocurrency platform. Secure, fast, and professional.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#">Markets</a></li>
+                        <li><a href="#">Wallet</a></li>
+                        <li><a href="#">Trading</a></li>
+                        <li><a href="#">Staking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CryptoVault. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Twitter">🐦</a>
+                    <a href="#" aria-label="LinkedIn">💼</a>
+                    <a href="#" aria-label="Telegram">✈️</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
